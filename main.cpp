@@ -1,6 +1,7 @@
 #include<glad/glad.h>
 #include<GLFW/glfw3.h>
 
+#include"Shader.h"
 #include<iostream>
 
 const char* vertexShaderSource = "#version 330 core\n"
